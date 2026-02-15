@@ -358,7 +358,7 @@ end
 
 -- Decide on the breadcrumbs separator
 local function getBreadcrumbsSeparator()
-    local msg = mw.message.new('wiki-book-breadcrumb-separator')
+    local msg = mw.message.new('wiki-book-breadcrumbs-separator')
     if msg:exists() and not msg:isBlank() then
         return msg:plain()
     else
