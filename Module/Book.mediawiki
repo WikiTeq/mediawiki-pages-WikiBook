@@ -831,6 +831,9 @@ end
 
 local function renderBookFooter(frame)
     local footer = mw.message.new('wiki-book-footer')
+    if not footer:exists() or footer:isBlank() then
+        return ''
+    end
     local renderFooter = frame:preprocess(footer:plain())
     local html = mw.html.create()
     html:tag('div'):attr('id', 'wiki-book-footer')
